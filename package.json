@@ -1,0 +1,31 @@
+{
+  "name": "@t-agent/subtitle-burner",
+  "version": "1.0.0",
+  "description": "Extract and burn subtitles from MP4 videos with customizable font size",
+  "main": "index.js",
+  "bin": {
+    "subtitle-burner": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ffmpeg",
+    "subtitle",
+    "video",
+    "burn",
+    "extract"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fluent-ffmpeg": "^2.1.2",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
